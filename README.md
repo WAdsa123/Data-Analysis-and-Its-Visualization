@@ -1,2 +1,2 @@
 # Data-Analysis-and-Its-Visualization
-You can see some data analysis and visualization metods which mainly based on the related kownledge of neural network.
+Analysis of the Relationship Between Survival Rate and Age Groups on the Titanic Based on CNN Neural Network and Its Result Visualization
